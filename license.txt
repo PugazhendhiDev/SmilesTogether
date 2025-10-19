@@ -1,0 +1,41 @@
+========================================
+Proprietary Software — Authored by Pugazhendhi D (https://github.com/PugazhendhiDev)
+========================================
+
+Copyright (c) 2025 Pugazhendhi D
+For SmilesTogether — developed by the founding team
+
+All rights reserved.
+
+This software and all code written by me (Pugazhendhi D) for this project
+is my property and may not be copied, modified, used, or redistributed
+without my written permission.
+
+========================================
+Third-Party Open-Source Libraries
+========================================
+
+This project uses the following open-source libraries:
+
+- react (MIT License) — https://github.com/facebook/react
+- react-dom (MIT License) — https://github.com/facebook/react
+- react-router (MIT License) — https://github.com/remix-run/react-router
+- tailwindcss (MIT License) — https://github.com/tailwindlabs/tailwindcss
+- @tailwindcss/vite (MIT License) — https://github.com/tailwindlabs/tailwindcss
+- lucide-react (MIT License) — https://github.com/lucide-icons/lucide
+- vite (MIT License) — https://github.com/vitejs/vite
+- eslint (MIT License) — https://github.com/eslint/eslint
+- eslint-plugin-react-hooks (MIT License) — https://github.com/facebook/react
+- eslint-plugin-react-refresh (MIT License) — https://github.com/pmmmwh/react-refresh-webpack-plugin
+- @types/react (MIT License) — https://github.com/DefinitelyTyped/DefinitelyTyped
+- @types/react-dom (MIT License) — https://github.com/DefinitelyTyped/DefinitelyTyped
+- @vitejs/plugin-react (MIT License) — https://github.com/vitejs/vite
+
+You must comply with the license terms of these libraries when using this software.
+
+========================================
+Notes
+========================================
+
+- My code is protected under copyright and may not be used, copied, or redistributed without my permission.
+- The open-source libraries included are governed by their respective MIT licenses, which allow use, modification, and redistribution under their terms.
