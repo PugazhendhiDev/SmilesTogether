@@ -5,7 +5,7 @@ import GiftASmile from '../components/giftASmile';
 import OurLocation from '../components/ourLocation';
 
 function Home() {
-    const images = ["https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=400&h=400&fit=crop", "https://preview--smiles-together-now.lovable.app/assets/community-work-3-DugoRxFR.jpg"];
+    const images = ["https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=400&h=400&fit=crop"];
 
     const duplicatedImages = [...images, ...images];
 

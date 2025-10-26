@@ -16,9 +16,9 @@ function Footer() {
                     <h2 className="text-blue-700 font-bold text-lg mb-2">Quick Links</h2>
                     <ul className="space-y-1 text-sm text-gray-500">
                         <li><a href="/about" className="hover:underline">About Us</a></li>
-                        <li><a href="/our-team" className="hover:underline">Our Team</a></li>
-                        <li><a href="/volunteer" className="hover:underline">Volunteer</a></li>
-                        <li><a href="/donor-registration" className="hover:underline">Donate</a></li>
+                        <li><a href="/" className="hover:underline">Events</a></li>
+                        <li><a href="/" className="hover:underline">Volunteer</a></li>
+                        <li><a href="/" className="hover:underline">Donate</a></li>
                     </ul>
                 </div>
 

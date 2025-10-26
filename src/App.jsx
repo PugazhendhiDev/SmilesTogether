@@ -5,6 +5,7 @@ import Navbar from "./components/navbar";
 import Footer from "./components/footer";
 import Logo from "./assets/logo.png";
 import Home from "./pages/home";
+import About from "./pages/about";
 
 function App() {
   const [loader, setLoader] = useState(true);
@@ -48,6 +49,7 @@ function App() {
           <Navbar />
           <Routes>
             <Route path="/" index element={<Home />} />
+            <Route path="/about" element={<About />} />
           </Routes>
           <Footer />
         </>
