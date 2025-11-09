@@ -15,7 +15,7 @@ function About() {
         { Name: "Pugazhendhi D", Role: "President & Co-Founder", Image: Pugazhendhi },
         { Name: "Nithyasree Satish", Role: "Vice-President & Secretary", Image: Nithya },
         { Name: "Preamkumar A", Role: "Treasurer & Finance Head", Image: Pream },
-        { Name: "Niraimathy Marthandan", Role: "Operations Head & Program Manager", Image: Niraimathy },
+        { Name: "Niraimathy Marthandan", Role: "Program Manager", Image: Niraimathy },
         { Name: "Preethi Shree R P", Role: "Media & Communications Head", Image: Preethi }
     ];
 

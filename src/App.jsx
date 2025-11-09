@@ -25,9 +25,7 @@ function App() {
           const index = Array.from(hiddenElements).indexOf(entry.target);
           entry.target.style.transitionDelay = `${index * 0.05}s`;
           entry.target.classList.add('show');
-        } else {
-          entry.target.classList.remove('show');
-        }
+        } 
       });
     });
 

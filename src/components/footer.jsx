@@ -24,17 +24,17 @@ function Footer() {
 
                 <div>
                     <h2 className="text-blue-700 font-bold text-lg mb-2">Contact</h2>
-                    <p className="text-sm text-gray-500">Email: <a href="mailto:" className="hover:underline">email</a></p>
+                    <p className="text-sm text-gray-500">Email: <a href="mailto:smilestogetherteam@gmail.com" className="hover:underline">smilestogetherteam@gmail.com</a></p>
                     <p className="text-sm text-gray-500">SmilesTogether,<br />Bangalore Highway Road, Kuthambakkam, Chennai, Tamil Nadu - 600124</p>
                 </div>
 
                 <div>
                     <h2 className="text-blue-700 font-bold text-lg mb-2">Follow Us</h2>
                     <div className="flex gap-4 mt-2">
-                        <a href="" aria-label="Facebook">
+                        <a href="https://www.linkedin.com/company/smilestogether/" aria-label="Linkedin">
                             <Linkedin className="text-gray-500 w-5 h-5 hover:text-blue-800" />
                         </a>
-                        <a href="" aria-label="Instagram">
+                        <a href="https://www.instagram.com/smiles.together/" aria-label="Instagram">
                             <Instagram className="text-gray-500 w-5 h-5 hover:text-blue-800" />
                         </a>
                     </div>

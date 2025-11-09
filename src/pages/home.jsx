@@ -26,7 +26,7 @@ function Home() {
                     className='absolute top-0 left-0 w-full h-full object-cover z-0'
                 />
 
-                <div className='relative z-10 flex justify-center items-center h-full text-center bg-black/30'>
+                <div className='relative z-10 flex justify-center items-center h-full text-center bg-gradient-to-t from-white/15 to-black/80'>
                     <div className='w-full md:w-3xl px-2 text-center flex flex-col gap-4 justify-center items-center'>
                         <h1 className="hide text-5xl sm:text-6xl md:text-9xl font-extrabold text-white">SMILES</h1>
                         <h1 className="hide text-5xl sm:text-6xl md:text-9xl font-extrabold text-blue-300">TOGETHER</h1>
@@ -102,6 +102,7 @@ function Home() {
                     <p className="hide text-center max-w-2xl mx-auto">
                         See the smiles we've created together through our community service initiatives
                     </p>
+                    <p className='hide text-red-700 text-center'>Will be in action soon</p>
                 </div>
 
                 <div className="hide overflow-hidden relative w-full py-10">
