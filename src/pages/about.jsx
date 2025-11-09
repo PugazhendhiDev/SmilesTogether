@@ -1,5 +1,5 @@
 import React from 'react';
-import FullLogo from "../assets/FullLogo.png";
+import FullLogo from "../assets/fullLogo.png";
 import Deliciaa from "../assets/BoardMembers/Deliciaa.jpg";
 import Ragavi from "../assets/BoardMembers/Ragavi.jpg";
 import Pugazhendhi from "../assets/BoardMembers/Pugazhendhi.jpg";
