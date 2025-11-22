@@ -23,9 +23,9 @@ function App() {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           const index = Array.from(hiddenElements).indexOf(entry.target);
-          entry.target.style.transitionDelay = `${index * 0.05}s`;
+          entry.target.style.transitionDelay = `${index * 0.01}s`;
           entry.target.classList.add('show');
-        } 
+        }
       });
     });
 

@@ -26,7 +26,7 @@ function Home() {
                     className='absolute top-0 left-0 w-full h-full object-cover z-0'
                 />
 
-                <div className='relative z-10 flex justify-center items-center h-full text-center bg-gradient-to-t from-white/15 to-black/80'>
+                <div className='relative z-10 flex justify-center items-center h-full text-center bg-linear-to-t from-white/15 to-black/80'>
                     <div className='w-full md:w-3xl px-2 text-center flex flex-col gap-4 justify-center items-center'>
                         <h1 className="hide text-5xl sm:text-6xl md:text-9xl font-extrabold text-white">SMILES</h1>
                         <h1 className="hide text-5xl sm:text-6xl md:text-9xl font-extrabold text-blue-300">TOGETHER</h1>
@@ -45,10 +45,10 @@ function Home() {
                             <div className='hide'>
                                 <button
                                     onClick={() => alert("Thanks for helping!")}
-                                    className='px-4 py-2 bg-white border-2 border-gray-500 text-lg text-black flex justify-center items-center gap-2 cursor-pointer rounded-xl
+                                    className='px-4 h-12 bg-white border-2 border-gray-500 text-lg text-black flex justify-center items-center gap-2 cursor-pointer rounded-xl
                     hover:bg-blue-800 hover:text-white hover:border-blue-800'
                                 >
-                                    <Heart /> <p>Make a Donation</p>
+                                    <Heart />
                                 </button>
                             </div>
                         </div>
@@ -56,7 +56,7 @@ function Home() {
                 </div>
             </div>
 
-            <div className='px-4 py-20 bg-gradient-to-br from-blue-100 to-green-100 w-full flex flex-col gap-4 justify-start items-center text-center'>
+            <div className='px-4 py-20 bg-linear-to-br from-blue-100 to-green-100 w-full flex flex-col gap-4 justify-start items-center text-center'>
                 <div className="container mx-auto px-4 mb-12">
                     <h2 className="hide text-3xl md:text-4xl font-bold text-center mb-4">Our Vision & Mission</h2>
                 </div>
@@ -79,13 +79,13 @@ function Home() {
                         The principles that guide every action we take
                     </p>
                 </div>
-                <div className="w-full max-w-5xl mx-auto md:p-10 md:pb-20 flex flex-wrap justify-center items-center gap-6 md:gap-8 overflow-hidden">
+                <div className="w-full max-w-5xl mx-auto pt-10 pb-10 md:p-10 md:pb-20 flex flex-wrap justify-center items-center gap-6 md:gap-8 overflow-hidden">
                     {coreValues.map((item, i) => (
                         <div key={i} className="hide">
                             <div className="py-6 w-40 md:w-44 h-52 bg-white border-2 border-gray-300 rounded-xl 
                       flex flex-col gap-2 justify-start items-center text-center
-                      transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-2xl transform-gpu">
-                                <div className="p-4 bg-gradient-to-br from-blue-300 to-green-300 flex justify-center items-center rounded-full">
+                      transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-lg md:hover:shadow-2xl transform-gpu">
+                                <div className="p-4 bg-linear-to-br from-blue-300 to-green-300 flex justify-center items-center rounded-full">
                                     {item.icon}
                                 </div>
                                 <h1 className="text-lg font-semibold">{item.title}</h1>
@@ -110,7 +110,7 @@ function Home() {
                         {duplicatedImages.map((image, index) => (
                             <div
                                 key={index}
-                                className="flex-shrink-0 w-72 h-48 md:w-96 md:h-64 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+                                className="shrink-0 w-72 h-48 md:w-96 md:h-64 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
                             >
                                 <img
                                     src={image}
@@ -120,8 +120,8 @@ function Home() {
                             </div>
                         ))}
                     </div>
-                    <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-gray-100 to-transparent pointer-events-none" />
-                    <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-gray-100 to-transparent pointer-events-none" />
+                    <div className="absolute inset-y-0 left-0 w-32 bg-linear-to-r from-gray-100 to-transparent pointer-events-none" />
+                    <div className="absolute inset-y-0 right-0 w-32 bg-linear-to-l from-gray-100 to-transparent pointer-events-none" />
                 </div>
             </div>
 
