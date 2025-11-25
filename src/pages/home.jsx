@@ -1,10 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
 import bg from "../assets/bg.jpg";
 import { Heart, Leaf, Lightbulb, Shield, Users } from 'lucide-react';
 import GiftASmile from '../components/giftASmile';
 import OurLocation from '../components/ourLocation';
 
 function Home() {
+    const [imageLoaded, setImageLoaded] = useState(false);
+
     const images = ["https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&h=400&fit=crop", "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=400&h=400&fit=crop"];
 
     const duplicatedImages = [...images, ...images];
@@ -24,9 +26,10 @@ function Home() {
                     src={bg}
                     alt="background"
                     className='absolute top-0 left-0 w-full h-full object-cover z-0'
+                    onLoad={() => setImageLoaded(true)}
                 />
 
-                <div className='relative z-10 flex justify-center items-center h-full text-center bg-linear-to-t from-white/15 to-black/80'>
+                <div className={`relative z-10 flex justify-center items-center h-full text-center ${imageLoaded ? "bg-linear-to-t from-white/15 to-black/80" : "bg-black"}`}>
                     <div className='w-full md:w-3xl px-2 text-center flex flex-col gap-4 justify-center items-center'>
                         <h1 className="hide text-5xl sm:text-6xl md:text-9xl font-extrabold text-white">SMILES</h1>
                         <h1 className="hide text-5xl sm:text-6xl md:text-9xl font-extrabold text-blue-300">TOGETHER</h1>

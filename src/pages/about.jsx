@@ -6,7 +6,6 @@ import Pugazhendhi from "../assets/BoardMembers/Pugazhendhi.jpg";
 import Nithya from "../assets/BoardMembers/Nithya.jpg";
 import Pream from "../assets/BoardMembers/Pream.jpg";
 import Niraimathy from "../assets/BoardMembers/Niraimathy.jpg";
-import Preethi from "../assets/BoardMembers/Preethi.jpg";
 
 function About() {
     const BoardMembers = [
@@ -16,7 +15,6 @@ function About() {
         { Name: "Nithyasree Satish", Role: "Vice-President & Secretary", Image: Nithya },
         { Name: "Preamkumar A", Role: "Treasurer & Finance Head", Image: Pream },
         { Name: "Niraimathy Marthandan", Role: "Program Manager", Image: Niraimathy },
-        { Name: "Preethi Shree R P", Role: "Media & Communications Head", Image: Preethi }
     ];
 
     return (
