@@ -17,7 +17,7 @@ function Footer() {
                     <ul className="space-y-1 text-sm text-gray-500">
                         <li><a href="/about" className="hover:underline">About Us</a></li>
                         <li><a href="/" className="hover:underline">Events</a></li>
-                        <li><a href="/" className="hover:underline">Volunteer</a></li>
+                        <li><a href="/volunteer" className="hover:underline">Volunteer</a></li>
                         <li><a href="/" className="hover:underline">Donate</a></li>
                     </ul>
                 </div>

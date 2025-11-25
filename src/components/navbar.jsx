@@ -32,7 +32,7 @@ function Navbar() {
                     <Link className={`text-lg ${scrollPos > 50 ? "text-black" : "text-white"} hover:text-blue-500 cursor-pointer font-bold`} to={"/"}>Home</Link>
                     <Link className={`text-lg ${scrollPos > 50 ? "text-black" : "text-white"} hover:text-blue-500 cursor-pointer font-bold`} to={"/about"}>About</Link>
                     <Link className={`text-lg ${scrollPos > 50 ? "text-black" : "text-white"} hover:text-blue-500 cursor-pointer font-bold`} to={"/"}>Events</Link>
-                    <Link className={`text-lg ${scrollPos > 50 ? "text-black" : "text-white"} hover:text-blue-500 cursor-pointer font-bold`} to={"/"}>Volunteer</Link>
+                    <Link className={`text-lg ${scrollPos > 50 ? "text-black" : "text-white"} hover:text-blue-500 cursor-pointer font-bold`} to={"/volunteer"}>Volunteer</Link>
                     <Link className='bg-blue-700 text-white hover:bg-blue-800 px-4 py-2 text-center rounded-xl text-lg cursor-pointer font-bold' to={"/"}>Donate</Link>
                 </div>
 
@@ -44,7 +44,7 @@ function Navbar() {
                 <Link className='text-lg text-gray-500 hover:text-blue-500 cursor-pointer font-bold' to={"/"} onClick={() => setIsMenuClicked(false)}>Home</Link>
                 <Link className='text-lg text-gray-500 hover:text-blue-500 cursor-pointer font-bold' to={"/about"} onClick={() => setIsMenuClicked(false)}>About</Link>
                 <Link className='text-lg text-gray-500 hover:text-blue-500 cursor-pointer font-bold' to={"/"} onClick={() => setIsMenuClicked(false)}>Events</Link>
-                <Link className='text-lg text-gray-500 hover:text-blue-500 cursor-pointer font-bold' to={"/"} onClick={() => setIsMenuClicked(false)}>Volunteer</Link>
+                <Link className='text-lg text-gray-500 hover:text-blue-500 cursor-pointer font-bold' to={"/volunteer"} onClick={() => setIsMenuClicked(false)}>Volunteer</Link>
                 <Link className='bg-blue-700 text-white hover:bg-blue-800 px-4 py-2 text-center rounded-xl text-lg cursor-pointer font-bold' to={"/"} onClick={() => setIsMenuClicked(false)}>Donate</Link>
             </div>
         </>
